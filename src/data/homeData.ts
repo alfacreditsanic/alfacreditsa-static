@@ -30,6 +30,7 @@ export const branches = [
     title: 'Estelí',
     address: 'Edificio Gonzáles 25vrs. al sur, segunda planta.',
     phone: '8338 9181',
+    landline: '2713 5807',
     coords: { lat: 13.092248, lng: -86.356702 }
   },
   {
@@ -37,27 +38,23 @@ export const branches = [
     title: 'Juigalpa',
     address: 'Banpro 1 ½ al sur.',
     phone: '8516 6426',
+    landline: '2510 3757',
     coords: { lat: 12.104718289069293, lng: -85.36467933348358 }
   },
   {
-    city: 'Managua Bolonia',
-    title: 'Managua Bolonia',
-    address: 'Reparto Bolonia del Portón Principal del donde fue el hospital militar 1 cuadra al lago 1 ½ abajo.',
+    city: 'Managua',
+    title: 'Managua',
+    address: 'Reparto San Juan, frente a Costado Noreste de Hispamer',
     phone: '7872 3485',
-    coords: { lat: 12.140, lng: -86.280 },
-  },
-  {
-    city: 'Managua Norte',
-    title: 'Managua Norte',
-    address: 'Barrio Romín Manrique costado oeste de los semáforos de la Tenderí.',
-    phone: '7553 4506',
-    coords: { lat: 12.145, lng: -86.253 },
+    landline: '2268 4447',
+    coords: { lat: 12.12846707977441, lng: -86.26724228146566 },
   },
   {
     city: 'Rivas',
     title: 'Rivas',
     address: 'Barrio Santa Ana Costado Norte Gimnasio Humberto Méndez.',
     phone: '8602 4655',
+    landline: '2565 1206',
     coords: { lat: 11.440, lng: -85.831 },
   },
   {
@@ -65,6 +62,7 @@ export const branches = [
     title: 'Sébaco',
     address: 'BDF 3 cuadras al Este.',
     phone: '8606 8189',
+    landline: '2775 3140',
     coords: { lat: 12.851679, lng: -86.096372 }
   },
   {
@@ -72,6 +70,7 @@ export const branches = [
     title: 'Leon',
     address: 'Barrio El Sagrario frente costado Noreste de la UNAN-León.',
     phone: '7872 3944',
+    landline: '2311 6263',
     coords: { lat: 12.43729894126253, lng: -86.87844989681538 }
   },
   {
@@ -79,6 +78,7 @@ export const branches = [
     title: 'Masaya',
     address: 'Barrio Mauricio Montenegro de Restaurante Verdi 75 varas al sur.',
     phone: '7872 3497',
+    landline: '2522 1520',
     coords: { lat: 11.983589, lng: -86.096922 }
   },
   {
@@ -86,6 +86,7 @@ export const branches = [
     title: 'Jinotepe',
     address: 'San Antonio, Frente al Costado oeste de donde fueron los Juzgados.',
     phone: '7872 3509',
+    landline: '2532 0565',
     coords: { lat: 11.850, lng: -86.200 },
   }
 ];

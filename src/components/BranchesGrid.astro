@@ -5,6 +5,7 @@ export interface Branch {
   title?: string;
   address?: string;
   phone?: string;
+  landline?: string;
   coords?: { lat: number; lng: number };
 }
 
@@ -115,10 +116,26 @@ function initialsFromCity(city = '') {
 
             {b.address && <p class="text-lg md:text-xl text-zinc-800 mt-2 leading-relaxed">{b.address}</p>}
 
-            {b.phone && (
-              <p class="mt-3">
-                <a class="font-semibold" href={`tel:${cleanPhone(b.phone)}`}>📞{b.phone}</a>
-              </p>
+            {(b.phone || b.landline) && (
+              <div class="mt-3 flex flex-row justify-between gap-1 text-base md:text-lg">
+                {b.landline && (
+                  <p class="text-zinc-800">
+                    <span class="font-medium text-zinc-600"></span>{' '}
+                    <a class="font-semibold" href={`tel:${cleanPhone(b.landline)}`}>
+                      ☎️ {b.landline}
+                    </a>
+                  </p>
+                )}
+                {b.phone && (
+                  <p class="text-zinc-800">
+                    <span class="font-medium text-zinc-600"></span>{' '}
+                    <a class="font-semibold" href={`tel:${cleanPhone(b.phone)}`}>
+                      📱 {b.phone}
+                    </a>
+                  </p>
+                )}
+                
+              </div>
             )}
           </article>
         );
