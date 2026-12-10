@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/((?!en-construccion|_astro/|_vercel/|favicon|alfacredit-sa-social).*)",
+      "has": [{ "type": "host", "value": "alfacreditsa.com" }],
+      "destination": "/en-construccion",
+      "permanent": false
+    },
+    {
+      "source": "/((?!en-construccion|_astro/|_vercel/|favicon|alfacredit-sa-social).*)",
+      "has": [{ "type": "host", "value": "www.alfacreditsa.com" }],
+      "destination": "/en-construccion",
+      "permanent": false
+    }
+  ]
+}
