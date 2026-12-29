@@ -10,7 +10,7 @@ export const benefitsData = [
   },
   {
     title: 'Respaldo y regulación que te brindan seguridad',
-    text: 'Somos regulados bajo CONAMI y la UAF, lo que garantiza un servicio financiero transparente y seguro.'
+    text: 'Somos regulados bajo CONAMI, lo que garantiza un servicio financiero transparente y seguro.'
   }
 ];
 
